@@ -1,0 +1,11 @@
+a = input("enter a number")
+b = input("enter another number")
+c = input("enter third number")
+print("first number is" + str(a) + "second number is " + str(b) + "third number is " + str(c))
+sum = int(a) + int(b) + int(c)
+print("result is " + str(sum))
+average = sum / 3
+print("average is " + str(average))
+divide = int(a) / int(b)
+print("divide is " + str(divide))
+print("thankyou")
